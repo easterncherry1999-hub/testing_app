@@ -62,3 +62,4 @@ If you have a general question about testing in Flutter, the best places to go a
 
 If you run into an issue with the sample itself, please
 [file an issue](https://github.com/flutter/samples/issues).
+# testing_app
